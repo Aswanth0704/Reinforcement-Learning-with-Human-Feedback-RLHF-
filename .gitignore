@@ -1,0 +1,39 @@
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# PyTorch model checkpoints
+*.pt
+*.pth
+
+# Environment & secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (RLHF-Visualizer)
+node_modules/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Training logs/plots
+*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
